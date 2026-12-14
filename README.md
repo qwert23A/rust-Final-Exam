@@ -59,4 +59,4 @@ Enter your choice (1-4): 1
 ```
 
 ## Author
-Name: _Your Name_ · Section: _Your Section_
+Name: ChuaLuelJay · Section: BSCpE-4A
